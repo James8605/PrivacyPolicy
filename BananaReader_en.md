@@ -1,5 +1,7 @@
 # Privacy Policy
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/simplyread/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/simplyread/)
+
 Last updated: November 24, 2026
 
 ## About the app

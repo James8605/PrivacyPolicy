@@ -1,5 +1,7 @@
 # Body Rhythm（节律）隐私政策
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/body-rhythm/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/body-rhythm/)
+
 生效日期：2026 年 10 月 26 日
 
 Body Rhythm（Rhythm，节律）是一款适用于 iPhone、iPad 和 Apple Watch 的间歇训练计时器。本政策说明本地训练功能、可选的 Apple 服务，以及免费版广告所涉及的数据处理。

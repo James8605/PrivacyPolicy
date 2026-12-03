@@ -1,5 +1,7 @@
 # Another Me (I, Simulator) Privacy Policy
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/another-me/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/another-me/)
+
 [简体中文](AnotherMe_cn.md)
 
 Effective date: October 16, 2026. Operator: James Zhang. Contact: zhangyang8605@gmail.com.

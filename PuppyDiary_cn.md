@@ -1,5 +1,7 @@
 # 狗狗日记隐私政策
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/puppy-diary/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/puppy-diary/)
+
 [English / 英文版](https://github.com/James8605/PrivacyPolicy/blob/master/PuppyDiary.md)
 
 生效日期：2026 年 9 月 14 日。最后更新：2026 年 11 月 25 日。运营者：Yang Zhang。联系邮箱：zhangyang8605@gmail.com。

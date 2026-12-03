@@ -1,5 +1,7 @@
 # Puppy Diary Privacy Policy
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/puppy-diary/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/puppy-diary/)
+
 [简体中文 / Chinese version](https://github.com/James8605/PrivacyPolicy/blob/master/PuppyDiary_cn.md)
 
 Effective date: September 14, 2026. Last updated: November 25, 2026. Operator: Yang Zhang. Contact: zhangyang8605@gmail.com.

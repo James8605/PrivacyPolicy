@@ -1,5 +1,7 @@
 # AI Joke Privacy Policy · AI 笑话隐私政策
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/ai-joke/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/ai-joke/)
+
 Updated November 10, 2026 · 更新日期：2026 年 11 月 10 日
 
 [English](#english) · [简体中文](#简体中文)

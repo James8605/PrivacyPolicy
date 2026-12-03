@@ -1,5 +1,7 @@
 # Privacy Policy
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/piano-lab/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/piano-lab/)
+
 **App:** Pianopedia 
 **Effective date:** 2026-05-09
 **Last updated:** 2026-11-25

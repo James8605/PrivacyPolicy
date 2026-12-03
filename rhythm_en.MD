@@ -1,5 +1,7 @@
 # Privacy Policy for Body Rhythm
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/body-rhythm/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/body-rhythm/)
+
 Effective date: October 26, 2026
 
 Body Rhythm (Rhythm) is an interval training timer for iPhone, iPad, and Apple Watch. This policy covers the app's local workout features, optional Apple services, and advertising in the free version.

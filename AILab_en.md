@@ -1,5 +1,7 @@
 # AI Lab Privacy Policy
 
+> The current privacy policy is hosted on the app website. [English](https://zhangyang8605.top/en/privacy/ai-lab/) · [简体中文](https://zhangyang8605.top/zh-cn/privacy/ai-lab/)
+
 [简体中文](https://github.com/James8605/PrivacyPolicy/blob/master/AILab_cn.md)
 
 Effective date: October 16, 2026. Developer: James Zhang. Contact: zhangyang8605@gmail.com.
